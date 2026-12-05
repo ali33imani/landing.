@@ -1,0 +1,100 @@
+/* General */
+* {
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    background: #101018;
+    color: white;
+    font-family: Arial;
+}
+
+/* Header */
+header {
+    display: flex;
+    justify-content: space-between;
+    padding: 25px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 10px;
+}
+
+/* Hero */
+.hero {
+    text-align: center;
+    padding: 120px 20px;
+}
+
+.hero h1 {
+    font-size: 40px;
+    margin-bottom: 20px;
+}
+
+.hero p {
+    color: #aaa;
+    margin-bottom: 25px;
+}
+
+.hero a {
+    background: #7557ff;
+    color: white;
+    padding: 12px 25px;
+    text-decoration: none;
+    border-radius: 5px;
+}
+
+/* Main Content */
+main {
+    text-align: center;
+    padding: 50px 20px;
+}
+
+.cards {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    margin-top: 30px;
+}
+
+.card {
+    background: #252535;
+    padding: 30px;
+    border-radius: 8px;
+}
+
+.card h3 {
+    color: #7557ff;
+    margin-bottom: 15px;
+}
+
+/* Footer */
+footer {
+    background: #252535;
+    text-align: center;
+    padding: 40px;
+}
+
+footer p {
+    color: #aaa;
+    margin: 15px;
+}
+
+/* Mobile */
+@media (max-width: 600px) {
+    header {
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    .cards {
+        flex-direction: column;
+    }
+
+    .hero h1 {
+        font-size: 28px;
+    }
+}
